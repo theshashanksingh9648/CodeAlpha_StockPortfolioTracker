@@ -1,0 +1,8 @@
+# Task 2 - Stock Portfolio Tracker
+# No external libraries required.
+# This project uses only Python built-in modules.
+
+# Built-in modules used:
+# - None (pure Python input/output and file handling)
+
+# Python version recommended: 3.7+
